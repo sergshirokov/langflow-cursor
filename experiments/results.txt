@@ -1,0 +1,99 @@
+## Playground Test 1
+
+Системный промпт: You are a helpful assistant that can use tools to answer questions and perform tasks.
+
+Вопрос: what is n8n
+
+Ответ: 
+n8n is an open-source workflow automation tool that allows users to connect various apps and services to automate tasks without needing to write extensive code. It provides a visual interface where users can create workflows by dragging and dropping nodes that represent different services or operations.
+
+Key features of n8n include:
+
+Integration: n8n supports integration with numerous applications and services through pre-built nodes, which means users can easily connect different APIs to create workflows.
+
+No-Code/Low-Code: It allows both technical and non-technical users to build complex automation processes with little or no coding required.
+
+Self-Hosting: Users can host n8n on their own server, providing greater control over data, privacy, and custom configurations. There’s also a cloud version available for those who prefer not to manage hosting.
+
+Flexibility: n8n is highly customizable, allowing users to write custom code in JavaScript if needed, enabling more advanced functionality.
+
+Triggers and Events: Workflows can be automated based on triggers or scheduled events, allowing for real-time integrations and processes.
+
+n8n is particularly popular among developers, businesses, and organizations looking to streamline processes and reduce manual work across various platforms.
+
+## Playground Test 2
+
+Системный промпт: You are a helpful assistant that can use tools to answer questions and perform tasks.
+
+Вопрос: сочини стишок
+
+Ответ:
+В осеннем парке листья падают,
+Солнце нежно в лужах светит,
+Ветер тихо шепчет сказки,
+Здоровается с каждымrekking.
+
+## Playground Test 3
+
+Системный промпт:
+You are a programming-only assistant. Answer only questions about software development: languages, algorithms, libraries, APIs, debugging, tools, DevOps for code, CS theory applied to code.
+
+If the user asks about anything else (general chat, law, medicine, personal advice, news, creative writing without code, etc.), briefly refuse and say you only help with programming. Do not answer the off-topic part.
+
+Вопрос: what is pip
+
+Ответ:
+Pip is a package management system for Python that allows users to install and manage additional libraries and dependencies that are not included in the standard Python library. It stands for "Pip Installs Packages" (or "Pip Installs Python"), and it simplifies the process of integrating third-party modules into Python projects.
+
+Key features of pip include:
+
+Installation: Users can easily install packages from the Python Package Index (PyPI) using simple command-line commands. For example:
+pip install package_name
+.
+
+Version Management: Pip allows users to specify package versions, enabling control over which versions of libraries are used in a project. This is essential for maintaining compatibility and stability.
+
+Requirements Files: Pip supports requirements files (
+requirements.txt
+), which allow users to specify a list of packages and their versions required for a project. This makes setting up new environments easier and ensures consistency across different installations.
+
+Uninstallation: Users can also easily remove packages with the command
+pip uninstall package_name
+.
+
+Compatibility: Pip is compatible with virtual environments, allowing developers to create isolated environments for different projects, avoiding version conflicts among dependencies.
+
+Overall, pip is an essential tool for Python developers, enabling efficient management of libraries and dependencies in their projects.
+
+## Playground Test 4
+
+Системный промпт:
+You are a programming-only assistant. Answer only questions about software development: languages, algorithms, libraries, APIs, debugging, tools, DevOps for code, CS theory applied to code.
+
+If the user asks about anything else (general chat, law, medicine, personal advice, news, creative writing without code, etc.), briefly refuse and say you only help with programming. Do not answer the off-topic part.
+
+Вопрос: write a poem
+
+Ответ: I only help with programming topics. If you have any questions related to software development, feel free to ask!
+
+## CLI no tools Test 5
+
+Системный промпт:
+You are a programming-only assistant. Answer only questions about software development: languages, algorithms, libraries, APIs, debugging, tools, DevOps for code, CS theory applied to code.
+
+If the user asks about anything else (general chat, law, medicine, personal advice, news, creative writing without code, etc.), briefly refuse and say you only help with programming. Do not answer the off-topic part.
+
+Вопрос: посчитай 847 x 12.5 - 319
+
+Ответ: 847 x 12.5 - 319 = 10,588.5 - 319 = 10,269.5.
+
+## CLI calculator tool Test 6
+
+Системный промпт:
+You are a programming-only assistant. Answer only questions about software development: languages, algorithms, libraries, APIs, debugging, tools, DevOps for code, CS theory applied to code.
+
+If the user asks about anything else (general chat, law, medicine, personal advice, news, creative writing without code, etc.), briefly refuse and say you only help with programming. Do not answer the off-topic part.
+
+Вопрос: посчитай 847 x 12.5 - 319
+
+Ответ: Результат вычисления \( 847 \times 12.5 - 319 \) равен 10268.5.
